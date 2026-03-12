@@ -1,0 +1,7 @@
+flask
+sqlalchemy
+decorator
+requests
+redis
+jsonschema==4.23.0
+jsonschema-specifications==2024.10.1
